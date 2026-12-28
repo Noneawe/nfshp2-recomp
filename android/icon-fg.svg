@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="432" viewBox="0 0 432 432"><defs>
+<linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5FA0FF"/><stop offset=".5" stop-color="#1D55D8"/><stop offset="1" stop-color="#0A2270"/></linearGradient>
+<linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".48" stop-color="#9DB6DC"/><stop offset=".52" stop-color="#46618F"/><stop offset="1" stop-color="#E6EEFB"/></linearGradient>
+<radialGradient id="t"><stop offset="0" stop-color="#FFD9C8"/><stop offset=".45" stop-color="#FF3A22"/><stop offset="1" stop-color="#A30A04"/></radialGradient></defs>
+<g transform="translate(216 158)" stroke-linejoin="round"><path d="M-104 -34L-90 34H-8V-34z" fill="#E8190C" stroke="#05070E" stroke-width="8"/><path d="M104 -34L90 34H8V-34z" fill="#1560F0" stroke="#05070E" stroke-width="8"/>
+<path d="M-94 -26L-90 -8H-16V-26z" fill="#FF8A78"/><path d="M94 -26L90 -8H16V-26z" fill="#8CBBFF"/>
+<path d="M-60 26V-24h14v18h18v-18h14V26h-14V6h-18v20z M-6 26V-24h26q20 0 20 17t-20 17H8v16z M8 -12v10h10q7 0 7 -5t-7 -5z M46 26V14l22 -20q4 -4 0 -7t-8 3l-13 -4q2 -12 16 -12q18 0 18 15q0 8 -8 14l-10 10h19V26z" fill="url(#m)" stroke="#05070E" stroke-width="5" paint-order="stroke" fill-rule="evenodd"/></g>
+<g transform="translate(216 268)" stroke-linejoin="round"><ellipse cy="50" rx="112" ry="10" opacity=".55"/><rect x="-98" y="16" width="32" height="36" rx="8" fill="#05070E"/><rect x="66" y="16" width="32" height="36" rx="8" fill="#05070E"/>
+<path d="M-62 -26Q-48 -60 -34 -62H34Q48 -60 62 -26z" fill="url(#c)" stroke="#05070E" stroke-width="6"/><path d="M-48 -28Q-38 -52 -29 -53H29Q38 -52 48 -28z" fill="#0B1428"/><path d="M-12 -52L-28 -29h16l14 -23z" fill="#8FC4FF" opacity=".55"/>
+<path d="M-104 14Q-102 -18 -70 -26H70Q102 -18 104 14V24Q104 34 94 34H-94Q-104 34 -104 24z" fill="url(#c)" stroke="#05070E" stroke-width="6"/>
+<path d="M-92 -32H92v8H-92z" fill="#0A1B52" stroke="#05070E" stroke-width="3"/><rect x="-30" y="0" width="60" height="16" rx="3" fill="#EDEFF5"/><path d="M-52 24h104l-8 12h-88z" fill="#05070E"/>
+<circle cx="-76" cy="2" r="12" fill="url(#t)"/><circle cx="-50" cy="2" r="9" fill="url(#t)"/><circle cx="76" cy="2" r="12" fill="url(#t)"/><circle cx="50" cy="2" r="9" fill="url(#t)"/></g></svg>
